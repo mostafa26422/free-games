@@ -1,0 +1,824 @@
+{
+  "palettes": {
+    "skinTones": [
+      {
+        "id": "porcelain",
+        "label": "Porcelain",
+        "hex": "#FFE5D9"
+      },
+      {
+        "id": "peach",
+        "label": "Warm Peach",
+        "hex": "#FCD5CE"
+      },
+      {
+        "id": "honey",
+        "label": "Golden Honey",
+        "hex": "#F4C29F"
+      },
+      {
+        "id": "caramel",
+        "label": "Caramel",
+        "hex": "#D89B72"
+      },
+      {
+        "id": "chestnut",
+        "label": "Chestnut",
+        "hex": "#A96E4B"
+      },
+      {
+        "id": "espresso",
+        "label": "Deep Espresso",
+        "hex": "#6F432A"
+      }
+    ],
+    "hairColors": [
+      {
+        "id": "butter-blonde",
+        "label": "Butter Blonde",
+        "hex": "#F7D47C"
+      },
+      {
+        "id": "strawberry",
+        "label": "Strawberry",
+        "hex": "#E07A5F"
+      },
+      {
+        "id": "chestnut-brown",
+        "label": "Chestnut",
+        "hex": "#6D4C3D"
+      },
+      {
+        "id": "midnight",
+        "label": "Midnight",
+        "hex": "#2B2D42"
+      },
+      {
+        "id": "lavender-magic",
+        "label": "Lavender Magic",
+        "hex": "#B892FF"
+      },
+      {
+        "id": "rose-pink",
+        "label": "Rose Pink",
+        "hex": "#FF8FAB"
+      },
+      {
+        "id": "aqua-mermaid",
+        "label": "Aqua Mermaid",
+        "hex": "#64DFDF"
+      },
+      {
+        "id": "silver-star",
+        "label": "Silver Star",
+        "hex": "#E2E8F0"
+      }
+    ],
+    "gownColors": [
+      {
+        "id": "royal-pink",
+        "label": "Royal Pink",
+        "primary": "#FF70A6",
+        "accent": "#FFE5EC"
+      },
+      {
+        "id": "lavender-dream",
+        "label": "Lavender Dream",
+        "primary": "#A06CD5",
+        "accent": "#F3E8FF"
+      },
+      {
+        "id": "sky-princess",
+        "label": "Sky Princess",
+        "primary": "#56CFE1",
+        "accent": "#E0FBFC"
+      },
+      {
+        "id": "mint-fairy",
+        "label": "Mint Fairy",
+        "primary": "#52B788",
+        "accent": "#D8F3DC"
+      },
+      {
+        "id": "sunshine-gold",
+        "label": "Sunshine Gold",
+        "primary": "#FFB703",
+        "accent": "#FFF3B0"
+      },
+      {
+        "id": "ruby-velvet",
+        "label": "Ruby Velvet",
+        "primary": "#E63946",
+        "accent": "#FFD6E0"
+      },
+      {
+        "id": "midnight-star",
+        "label": "Midnight Star",
+        "primary": "#3A0CA3",
+        "accent": "#C77DFF"
+      },
+      {
+        "id": "snow-pearl",
+        "label": "Snow Pearl",
+        "primary": "#F8FAFC",
+        "accent": "#BAE6FD"
+      }
+    ],
+    "tiaraMetals": [
+      {
+        "id": "gold",
+        "label": "Royal Gold",
+        "hex": "#FFD166"
+      },
+      {
+        "id": "silver",
+        "label": "Moon Silver",
+        "hex": "#E2E8F0"
+      },
+      {
+        "id": "rose-gold",
+        "label": "Rose Gold",
+        "hex": "#F4A29E"
+      },
+      {
+        "id": "platinum",
+        "label": "Starlight Platinum",
+        "hex": "#E5E7EB"
+      },
+      {
+        "id": "bronze",
+        "label": "Antique Bronze",
+        "hex": "#CD7F32"
+      }
+    ],
+    "tiaraGems": [
+      {
+        "id": "ruby",
+        "label": "Ruby",
+        "hex": "#FF4D6D"
+      },
+      {
+        "id": "sapphire",
+        "label": "Sapphire",
+        "hex": "#3A86FF"
+      },
+      {
+        "id": "emerald",
+        "label": "Emerald",
+        "hex": "#2EC4B6"
+      },
+      {
+        "id": "amethyst",
+        "label": "Amethyst",
+        "hex": "#9D4EDD"
+      },
+      {
+        "id": "diamond",
+        "label": "Diamond",
+        "hex": "#CAF0F8"
+      },
+      {
+        "id": "tourmaline",
+        "label": "Pink Tourmaline",
+        "hex": "#FF85A1"
+      },
+      {
+        "id": "citrine",
+        "label": "Sunlit Citrine",
+        "hex": "#FFB703"
+      },
+      {
+        "id": "opal",
+        "label": "Rainbow Opal",
+        "hex": "#A0E7E5"
+      }
+    ],
+    "tiaraSizes": [
+      {
+        "id": "delicate",
+        "label": "Delicate",
+        "scale": 0.85
+      },
+      {
+        "id": "classic",
+        "label": "Classic",
+        "scale": 1.0
+      },
+      {
+        "id": "grand",
+        "label": "Grand Royal",
+        "scale": 1.2
+      }
+    ],
+    "tiaraEffects": [
+      {
+        "id": "none",
+        "label": "None"
+      },
+      {
+        "id": "twinkle",
+        "label": "Twinkle Glint"
+      },
+      {
+        "id": "glow",
+        "label": "Royal Glow"
+      }
+    ],
+    "shoeColors": [
+      {
+        "id": "glass",
+        "label": "Glass Ice",
+        "hex": "#E0FBFC"
+      },
+      {
+        "id": "royal-pink",
+        "label": "Royal Pink",
+        "hex": "#FF70A6"
+      },
+      {
+        "id": "gold",
+        "label": "Royal Gold",
+        "hex": "#FFD166"
+      },
+      {
+        "id": "silver",
+        "label": "Silver Star",
+        "hex": "#E2E8F0"
+      },
+      {
+        "id": "lavender",
+        "label": "Lavender",
+        "hex": "#A06CD5"
+      },
+      {
+        "id": "ruby",
+        "label": "Ruby Red",
+        "hex": "#E63946"
+      },
+      {
+        "id": "midnight",
+        "label": "Midnight",
+        "hex": "#2B2D42"
+      }
+    ],
+    "makeup": {
+      "lipstick": [
+        {
+          "id": "none",
+          "label": "Natural",
+          "hex": "transparent"
+        },
+        {
+          "id": "berry",
+          "label": "Berry",
+          "hex": "#E63946"
+        },
+        {
+          "id": "rose",
+          "label": "Rose",
+          "hex": "#FF70A6"
+        },
+        {
+          "id": "peach",
+          "label": "Peach",
+          "hex": "#FF9770"
+        },
+        {
+          "id": "plum",
+          "label": "Plum",
+          "hex": "#9D4EDD"
+        }
+      ],
+      "blush": [
+        {
+          "id": "none",
+          "label": "Natural",
+          "hex": "transparent"
+        },
+        {
+          "id": "soft-pink",
+          "label": "Soft Pink",
+          "hex": "#FF8FAB"
+        },
+        {
+          "id": "coral",
+          "label": "Coral",
+          "hex": "#FF9E80"
+        },
+        {
+          "id": "berry-glow",
+          "label": "Berry Glow",
+          "hex": "#E56B6F"
+        }
+      ],
+      "eyeshadow": [
+        {
+          "id": "none",
+          "label": "Natural",
+          "hex": "transparent"
+        },
+        {
+          "id": "lavender",
+          "label": "Lavender",
+          "hex": "#C77DFF"
+        },
+        {
+          "id": "sky",
+          "label": "Sky",
+          "hex": "#72EFDD"
+        },
+        {
+          "id": "gold",
+          "label": "Gold",
+          "hex": "#FFD166"
+        },
+        {
+          "id": "rose",
+          "label": "Rose",
+          "hex": "#FF8FAB"
+        }
+      ],
+      "faceGems": [
+        {
+          "id": "none",
+          "label": "None",
+          "shape": "none"
+        },
+        {
+          "id": "stars",
+          "label": "Starlight",
+          "shape": "stars"
+        },
+        {
+          "id": "hearts",
+          "label": "Sweet Hearts",
+          "shape": "hearts"
+        },
+        {
+          "id": "diamonds",
+          "label": "Crystal Drops",
+          "shape": "diamonds"
+        }
+      ]
+    }
+  },
+  "items": {
+    "hairstyles": [
+      {
+        "id": "royal-waves",
+        "label": "Royal Waves",
+        "backPath": "M 105 95 C 85 130, 82 210, 96 260 C 110 272, 132 265, 138 240 L 182 240 C 188 265, 210 272, 224 260 C 238 210, 235 130, 215 95 C 195 62, 125 62, 105 95 Z",
+        "frontPath": "M 110 105 C 112 72, 145 60, 160 64 C 175 60, 208 72, 210 105 C 198 86, 178 84, 160 92 C 142 84, 122 86, 110 105 Z"
+      },
+      {
+        "id": "high-bun",
+        "label": "Ballerina Bun",
+        "backPath": "M 134 52 C 134 30, 186 30, 186 52 C 186 70, 134 70, 134 52 Z M 112 102 C 112 68, 208 68, 208 102 L 204 125 L 116 125 Z",
+        "frontPath": "M 112 104 C 116 74, 148 66, 160 72 C 172 66, 204 74, 208 104 C 194 86, 174 84, 160 90 C 146 84, 126 86, 112 104 Z"
+      },
+      {
+        "id": "twin-braids",
+        "label": "Twin Braids",
+        "backPath": "M 110 98 C 96 125, 92 175, 98 235 C 102 245, 114 245, 118 235 C 122 185, 120 140, 126 112 Z M 210 98 C 224 125, 228 175, 222 235 C 218 245, 206 245, 202 235 C 198 185, 200 140, 194 112 Z M 112 95 C 122 65, 198 65, 208 95 Z",
+        "frontPath": "M 110 104 C 118 72, 150 66, 160 76 C 170 66, 202 72, 210 104 C 194 88, 176 86, 160 94 C 144 86, 126 88, 110 104 Z"
+      },
+      {
+        "id": "pixie-curls",
+        "label": "Pixie Curls",
+        "backPath": "M 104 102 C 98 70, 130 56, 160 58 C 190 56, 222 70, 216 102 C 218 122, 208 138, 196 140 L 124 140 C 112 138, 102 122, 104 102 Z",
+        "frontPath": "M 106 104 C 110 74, 138 62, 160 68 C 182 62, 210 74, 214 104 C 202 90, 188 86, 174 92 C 164 82, 150 84, 140 92 C 128 86, 116 90, 106 104 Z"
+      },
+      {
+        "id": "long-ponytail",
+        "label": "Royal Ponytail",
+        "backPath": "M 168 68 C 218 68, 242 135, 228 248 C 218 260, 198 254, 196 235 C 202 175, 196 125, 176 98 Z M 112 102 C 114 66, 206 66, 208 102 L 202 125 L 118 125 Z",
+        "frontPath": "M 110 104 C 114 72, 148 62, 160 68 C 172 62, 206 72, 210 104 C 194 86, 176 84, 160 90 C 144 84, 126 86, 110 104 Z"
+      }
+    ],
+    "gowns": [
+      {
+        "id": "classic-ballgown",
+        "label": "Classic Ballgown",
+        "bodicePath": "M 134 186 L 186 186 L 182 238 L 138 238 Z",
+        "skirtPath": "M 138 238 C 102 270, 74 340, 76 396 C 122 408, 198 408, 244 396 C 246 340, 218 270, 182 238 Z",
+        "trimPath": "M 134 186 Q 160 202 186 186 M 78 386 Q 120 398 160 388 Q 200 398 242 386",
+        "sleevePath": "M 122 184 C 114 192, 118 206, 134 202 Z M 198 184 C 206 192, 202 206, 186 202 Z"
+      },
+      {
+        "id": "starlight-tulle",
+        "label": "Starlight Tulle",
+        "bodicePath": "M 136 188 L 184 188 L 180 236 L 140 236 Z",
+        "skirtPath": "M 140 236 C 95 268, 66 332, 82 392 C 118 404, 202 404, 238 392 C 254 332, 225 268, 180 236 Z",
+        "trimPath": "M 140 236 Q 160 252 180 236 M 98 320 Q 160 342 222 320",
+        "sleevePath": "M 128 184 C 118 188, 120 202, 136 198 Z M 192 184 C 202 188, 200 202, 184 198 Z"
+      },
+      {
+        "id": "fairy-petal",
+        "label": "Fairy Petal",
+        "bodicePath": "M 135 186 L 185 186 L 180 236 L 140 236 Z",
+        "skirtPath": "M 140 236 C 108 265, 84 328, 92 388 L 126 372 L 160 396 L 194 372 L 228 388 C 236 328, 212 265, 180 236 Z",
+        "trimPath": "M 135 186 Q 160 204 185 186 M 140 236 L 160 256 L 180 236",
+        "sleevePath": "M 124 186 Q 112 196 135 200 Z M 196 186 Q 208 196 185 200 Z"
+      },
+      {
+        "id": "mermaid-sparkle",
+        "label": "Mermaid Sparkle",
+        "bodicePath": "M 136 186 L 184 186 L 182 238 L 138 238 Z",
+        "skirtPath": "M 138 238 C 130 278, 134 325, 118 358 C 102 384, 86 394, 96 402 C 132 406, 188 406, 224 402 C 234 394, 218 384, 202 358 C 186 325, 190 278, 182 238 Z",
+        "trimPath": "M 138 238 Q 160 248 182 238 M 118 358 Q 160 374 202 358",
+        "sleevePath": "M 128 186 C 122 190, 124 198, 136 196 Z M 192 186 C 198 190, 196 198, 184 196 Z"
+      }
+    ],
+    "tiaras": [
+      {
+        "id": "none",
+        "label": "No Tiara"
+      },
+      {
+        "id": "royal-crown",
+        "label": "Royal Crown"
+      },
+      {
+        "id": "star-diadem",
+        "label": "Star Diadem"
+      },
+      {
+        "id": "floral-circlet",
+        "label": "Floral Circlet"
+      }
+    ],
+    "accessories": {
+      "handheld": [
+        {
+          "id": "none",
+          "label": "None"
+        },
+        {
+          "id": "star-wand",
+          "label": "Star Wand"
+        },
+        {
+          "id": "royal-scepter",
+          "label": "Royal Scepter"
+        },
+        {
+          "id": "flower-bouquet",
+          "label": "Rose Bouquet"
+        }
+      ],
+      "necklaces": [
+        {
+          "id": "none",
+          "label": "None"
+        },
+        {
+          "id": "pearl-strand",
+          "label": "Pearl Strand"
+        },
+        {
+          "id": "heart-pendant",
+          "label": "Heart Pendant"
+        }
+      ],
+      "wings": [
+        {
+          "id": "none",
+          "label": "No Wings"
+        },
+        {
+          "id": "fairy-wings",
+          "label": "Fairy Wings"
+        },
+        {
+          "id": "butterfly-wings",
+          "label": "Butterfly Wings"
+        }
+      ]
+    },
+    "shoes": [
+      {
+        "id": "glass-slippers",
+        "label": "Glass Slippers"
+      },
+      {
+        "id": "ballet-flats",
+        "label": "Ballet Flats"
+      },
+      {
+        "id": "royal-heels",
+        "label": "Royal Heels"
+      },
+      {
+        "id": "sparkle-boots",
+        "label": "Sparkle Boots"
+      },
+      {
+        "id": "barefoot",
+        "label": "Barefoot"
+      }
+    ]
+  },
+  "royalNames": {
+    "prefixes": [
+      "Princess",
+      "Queen",
+      "Duchess",
+      "Lady"
+    ],
+    "firstNames": [
+      "Luna",
+      "Aurora",
+      "Celeste",
+      "Rosalie",
+      "Aria",
+      "Seraphina",
+      "Willow",
+      "Elena",
+      "Violet",
+      "Freya",
+      "Ivy",
+      "Clara"
+    ],
+    "realms": [
+      "Starlight Castle",
+      "Crystal Kingdom",
+      "Rosewood Palace",
+      "Moonbeam Valley",
+      "Rainbow Meadow",
+      "Silvermist Isle",
+      "Sunpetal Court",
+      "Dreamcloud Tower"
+    ]
+  },
+  "characterTypes": [
+    {
+      "id": "princess",
+      "name": "Princess",
+      "icon": "👑"
+    },
+    {
+      "id": "mermaid",
+      "name": "Mermaid",
+      "icon": "🧜‍♀️"
+    },
+    {
+      "id": "fairy",
+      "name": "Fairy",
+      "icon": "🧚‍♀️"
+    },
+    {
+      "id": "angel",
+      "name": "Angel",
+      "icon": "👼"
+    },
+    {
+      "id": "demon",
+      "name": "Demon",
+      "icon": "😈"
+    }
+  ],
+  "powers": [
+    {
+      "id": "starlight",
+      "name": "Starlight Sparkles",
+      "icon": "✨",
+      "color": "#F7D060",
+      "accent": "#C77DFF"
+    },
+    {
+      "id": "bubbles",
+      "name": "Ocean Bubbles",
+      "icon": "🫧",
+      "color": "#72EFDD",
+      "accent": "#48BFE3"
+    },
+    {
+      "id": "fairy-dust",
+      "name": "Fairy Dust",
+      "icon": "🌸",
+      "color": "#FF70A6",
+      "accent": "#FFD6E0"
+    },
+    {
+      "id": "sunbeam",
+      "name": "Sunbeam Halo",
+      "icon": "☀️",
+      "color": "#FFD166",
+      "accent": "#FFF3B0"
+    },
+    {
+      "id": "hearts",
+      "name": "Playful Hearts",
+      "icon": "💖",
+      "color": "#FF4D6D",
+      "accent": "#FF8FA3"
+    }
+  ],
+  "pets": [
+    {
+      "id": "none",
+      "name": "No Pet",
+      "icon": "🚫"
+    },
+    {
+      "id": "puppy",
+      "name": "Royal Puppy",
+      "icon": "🐶",
+      "color": "#E6B88A"
+    },
+    {
+      "id": "kitten",
+      "name": "Velvet Kitten",
+      "icon": "🐱",
+      "color": "#F5D0C5"
+    },
+    {
+      "id": "dragon",
+      "name": "Baby Dragon",
+      "icon": "🐉",
+      "color": "#7AE582"
+    },
+    {
+      "id": "seahorse",
+      "name": "Seahorse",
+      "icon": "🦄",
+      "color": "#48CAE4"
+    },
+    {
+      "id": "unicorn",
+      "name": "Unicorn Foal",
+      "icon": "🦄",
+      "color": "#F8AD9D"
+    }
+  ],
+  "petColors": [
+    {
+      "id": "default",
+      "label": "Natural",
+      "hex": ""
+    },
+    {
+      "id": "golden",
+      "label": "Golden",
+      "hex": "#FFD166"
+    },
+    {
+      "id": "snow-white",
+      "label": "Snow White",
+      "hex": "#F8FAFC"
+    },
+    {
+      "id": "midnight",
+      "label": "Midnight",
+      "hex": "#334155"
+    },
+    {
+      "id": "rose-pink",
+      "label": "Rose Pink",
+      "hex": "#FF8FAB"
+    },
+    {
+      "id": "sky-blue",
+      "label": "Sky Blue",
+      "hex": "#72EFDD"
+    },
+    {
+      "id": "lavender",
+      "label": "Lavender",
+      "hex": "#C77DFF"
+    },
+    {
+      "id": "chocolate",
+      "label": "Chocolate",
+      "hex": "#8D5B4C"
+    }
+  ],
+  "petAccessories": [
+    {
+      "id": "none",
+      "label": "None",
+      "icon": "🚫"
+    },
+    {
+      "id": "bow",
+      "label": "Satin Bow",
+      "icon": "🎀"
+    },
+    {
+      "id": "crown",
+      "label": "Mini Crown",
+      "icon": "👑"
+    },
+    {
+      "id": "cape",
+      "label": "Royal Cape",
+      "icon": "🦸"
+    },
+    {
+      "id": "scarf",
+      "label": "Cozy Scarf",
+      "icon": "🧣"
+    },
+    {
+      "id": "glasses",
+      "label": "Star Glasses",
+      "icon": "🕶️"
+    }
+  ],
+  "customGownOptions": {
+    "bodices": [
+      {
+        "id": "sweetheart",
+        "label": "Sweetheart",
+        "bodicePath": "M 134 188 Q 147 196 160 190 Q 173 196 186 188 L 182 240 L 138 240 Z"
+      },
+      {
+        "id": "ruffled",
+        "label": "Ruffled",
+        "bodicePath": "M 132 186 Q 160 194 188 186 L 184 240 L 136 240 Z"
+      },
+      {
+        "id": "corset",
+        "label": "Corset",
+        "bodicePath": "M 134 186 L 186 186 L 180 240 L 140 240 Z"
+      },
+      {
+        "id": "regal",
+        "label": "Regal",
+        "bodicePath": "M 132 182 Q 160 174 188 182 L 182 240 L 138 240 Z"
+      }
+    ],
+    "skirts": [
+      {
+        "id": "ballgown",
+        "label": "Ballgown",
+        "skirtPath": "M 138 238 C 94 274, 72 342, 68 394 Q 160 410 252 394 C 248 342, 226 274, 182 238 Z"
+      },
+      {
+        "id": "petal",
+        "label": "Petal",
+        "skirtPath": "M 138 238 C 102 276, 86 334, 86 382 Q 112 398 134 382 Q 160 404 186 382 Q 208 398 234 382 C 234 334, 218 276, 182 238 Z"
+      },
+      {
+        "id": "mermaid",
+        "label": "Mermaid",
+        "skirtPath": "M 138 238 C 128 286, 134 330, 136 352 C 118 374, 96 392, 86 402 Q 160 412 234 402 C 224 392, 202 374, 184 352 C 186 330, 192 286, 182 238 Z"
+      },
+      {
+        "id": "tea-length",
+        "label": "Tea-Length",
+        "skirtPath": "M 138 238 C 106 270, 92 316, 90 352 Q 160 366 230 352 C 228 316, 214 270, 182 238 Z"
+      }
+    ],
+    "sleeves": [
+      {
+        "id": "puff",
+        "label": "Puff",
+        "sleevePath": "M 134 188 C 112 178, 108 206, 126 212 Z M 186 188 C 208 178, 212 206, 194 212 Z"
+      },
+      {
+        "id": "off-shoulder",
+        "label": "Off-Shoulder",
+        "sleevePath": "M 136 196 C 118 194, 114 210, 128 214 Z M 184 196 C 202 194, 206 210, 192 214 Z"
+      },
+      {
+        "id": "bell",
+        "label": "Bell",
+        "sleevePath": "M 134 188 L 106 228 Q 118 234 128 224 Z M 186 188 L 214 228 Q 202 234 192 224 Z"
+      },
+      {
+        "id": "sleeveless",
+        "label": "Sleeveless",
+        "sleevePath": ""
+      }
+    ],
+    "waistTrims": [
+      { "id": "none", "label": "None" },
+      { "id": "bow", "label": "Satin Bow" },
+      { "id": "sash", "label": "Royal Sash" },
+      { "id": "flowers", "label": "Flower Garland" }
+    ],
+    "patterns": [
+      { "id": "none", "label": "Solid" },
+      { "id": "stars", "label": "Stars" },
+      { "id": "hearts", "label": "Hearts" },
+      { "id": "dots", "label": "Polka Dots" },
+      { "id": "stripes", "label": "Stripes" },
+      { "id": "glitter", "label": "Glitter" }
+    ],
+    "colors": [
+      { "id": "royal-pink", "label": "Royal Pink", "hex": "#FF70A6" },
+      { "id": "blush-rose", "label": "Blush Rose", "hex": "#FFB3C6" },
+      { "id": "lavender", "label": "Lavender", "hex": "#A06CD5" },
+      { "id": "lilac", "label": "Lilac Mist", "hex": "#D8BBFF" },
+      { "id": "sky-blue", "label": "Sky Blue", "hex": "#56CFE1" },
+      { "id": "royal-blue", "label": "Royal Blue", "hex": "#3A86FF" },
+      { "id": "mint", "label": "Mint Fairy", "hex": "#52B788" },
+      { "id": "emerald", "label": "Emerald", "hex": "#2D6A4F" },
+      { "id": "gold", "label": "Royal Gold", "hex": "#FFD166" },
+      { "id": "ruby", "label": "Ruby Red", "hex": "#E63946" },
+      { "id": "ivory", "label": "Pearl Ivory", "hex": "#FFF8F0" },
+      { "id": "midnight", "label": "Midnight", "hex": "#2B2D42" }
+    ]
+  }
+}
