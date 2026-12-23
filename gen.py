@@ -125,14 +125,15 @@ NAV = {"en": [("Home", "index.html"), ("Credits", "credits/index.html")],
 
 
 def header(lang, rel):
-    home, cred = NAV[lang]
+    home_label, home_href = NAV[lang][0]
+    cred_label, cred_href = NAV[lang][1]
     other = ("ar/index.html", "عربي") if lang == "en" else ("index.html", "English")
     return f'''<body class="{lang}">
 <header class="top"><div class="wrap">
 <a class="logo" href="{rel}index.html">Free<span>Games</span></a>
 <nav>
-<a href="{rel}{home}">{home and (home if lang=="en" else "الرئيسية")}</a>
-<a href="{rel}{cred}">{cred if lang=="en" else "المصادر"}</a>
+<a href="{rel}{home_href}">{home_label}</a>
+<a href="{rel}{cred_href}">{cred_label}</a>
 <a class="lang" href="{rel}{other[0]}">{other[1]}</a>
 </nav>
 </div></header>'''
@@ -211,21 +212,21 @@ def page_index(games, lang):
 
 def page_category(games, cat, lang):
     c = CATMAP[cat]
-    rel = "../" if lang == "en" else "../../"
+    rel = "../../" if lang == "en" else "../../../"
     path = f"category/{cat}/index.html" if lang == "en" else f"ar/category/{cat}/index.html"
     items = sorted([g for g in games if g["cat"] == cat], key=lambda g: g["name"].lower())
     if lang == "en":
         title = f"{c[1]} - Play Free Online"
         desc = f"Free {c[1].lower()} in your browser. {c[3]} No download, no sign-up."
         h1, lead = c[1], c[3]
-        count = f"{len(items)} games in this category"
+        count = f"{len(items)} game" + ("" if len(items) == 1 else "s") + " in this category"
         other_h = "Other categories"
         back = "← All games"
     else:
         title = f"{c[2]} - العب أون لاين مجاناً"
         desc = f"{c[2]} مجانية في المتصفح. {c[4]} بدون تحميل وبدون تسجيل."
         h1, lead = c[2], c[4]
-        count = f"{len(items)} ألعاب في القسم ده"
+        count = (f"{len(items)} لعبة في القسم ده" if len(items) == 1 else f"{len(items)} ألعاب في القسم ده")
         other_h = "أقسام تانية"
         back = "← كل الألعاب"
     ld = {"@context": "https://schema.org", "@type": "CollectionPage", "name": c[1] if lang == "en" else c[2],
